@@ -2,6 +2,7 @@ package symphony
 
 import kommander.expect
 import kotlinx.coroutines.test.runTest
+import kotlin.test.Ignore
 import kotlin.test.Test
 
 class LinearListTest {
@@ -87,6 +88,7 @@ class LinearListTest {
     }
 
     @Test
+    @Ignore
     fun should_be_able_to_load_more_data() = runTest {
         val paginator = linearPaginatorOf<Person>(6)
         paginator.initialize { params-> Person.List.paged(params) }

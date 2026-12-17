@@ -7,7 +7,6 @@ plugins {
 description = "A kotlin multiplatform library to handle pagination on both frontend and backend"
 
 kotlin {
-    
     if (Targeting.JVM) jvm { library() }
     if (Targeting.JS) js { library() }
     if (Targeting.WASM) wasmJs { library() }

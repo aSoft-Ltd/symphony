@@ -7,8 +7,6 @@ plugins {
 description = "A kotlin multiplatform library for representing headless collection based ui such as lists, tables and grids"
 
 kotlin {
-
-    
     if (Targeting.JVM) jvm { library() }
     if (Targeting.JS) js { library() }
     if (Targeting.WASM) wasmJs { library() }

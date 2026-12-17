@@ -7,10 +7,6 @@ plugins {
 description = "A kotlin multiplatform library for headless input fields"
 
 kotlin {
-    compilerOptions {
-        freeCompilerArgs.add("-Xjs {d-function-exporting")
-    }
-
     if (Targeting.JVM) jvm { library() }
     if (Targeting.JS) js { library() }
     if (Targeting.WASM) wasmJs { library() }
@@ -27,6 +23,7 @@ kotlin {
             api(libs.neat.validation)
             api(libs.kevlar.core)
             api(libs.lexi.console)
+            api(kotlinx.coroutines.core)
             api(kotlinx.serialization.core)
         }
 

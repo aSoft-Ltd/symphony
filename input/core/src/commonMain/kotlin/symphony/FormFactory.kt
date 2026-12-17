@@ -79,7 +79,7 @@ fun <R, P : Any, F : Fields<P>> F.toForm(
     heading: String,
     details: String,
     config: SubmitConfig,
-    @BuilderInference builder: SubmitBuilder<P, R>
+    builder: SubmitBuilder<P, R>
 ): Form<R, P, F> = FormImpl(
     heading = heading,
     details = details,

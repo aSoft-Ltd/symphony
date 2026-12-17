@@ -4,7 +4,7 @@ package symphony
 
 import kotlinx.JsExport
 
-sealed interface ChoiceField<out O> {
+sealed interface ChoiceField<O> {
     val items: Collection<O & Any>
     val mapper: (O & Any) -> Option
 
